@@ -1,1 +1,2 @@
 vless://9e563c7c-d049-4b0c-b930-d761c28575db@45.38.139.218:42438?security=&encryption=none&headerType=&type=tcp#K-VPN-Mehdi.S
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOVm9zUTZFWXVSdjFRd3d4X242aWl4YWhGbE9ydEFWMA@tr1.serviceinfo7.ir:10808#%D8%B2%D8%A7%D9%BE%D8%A7%D8%B3
