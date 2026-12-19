@@ -1,1 +1,2 @@
 vless://7db440aa-ea9e-4c33-a148-e4a5677804ca@45.38.139.218:42438?security=&encryption=none&headerType=&type=tcp#K-VPN-Naser.S
+vless://02586dcd-3bf5-4398-9575-38462122aa8a@fn1-sos.serviceinfo7.ir:7072?security=reality&encryption=none&pbk=BwSPUuAXIDw4yP6wAHWHyyxdKhneX8gflljkODKi5l0&headerType=none&fp=chrome&type=tcp&sni=www.numberland.ir&sid=011e0bfd8ebd4df7#%F0%9F%87%AB%F0%9F%87%AE%20%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%DB%8C%20
