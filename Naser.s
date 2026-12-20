@@ -1,2 +1,1 @@
-vless://7db440aa-ea9e-4c33-a148-e4a5677804ca@45.38.139.218:42438?security=&encryption=none&headerType=&type=tcp#K-VPN-Naser.S
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOVm9zUTZFWXVSdjFRd3d4X242aWl4YWhGbE9ydEFWMA@fn1.serviceinfo7.ir:10808#%F0%9F%87%AB%F0%9F%87%AE%20%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%DB%8C
+vless://7db440aa-ea9e-4c33-a148-e4a5677804ca@185.179.154.182:42438?encryption=none&security=none&type=tcp#K-VPN-Naser.S
