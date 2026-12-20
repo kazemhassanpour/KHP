@@ -1,2 +1,1 @@
-vless://dba9d93f-6131-4931-818e-2c2b2aecd25a@45.38.139.218:42438?security=&encryption=none&headerType=&type=tcp#K-VPN-Kazem
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOVm9zUTZFWXVSdjFRd3d4X242aWl4YWhGbE9ydEFWMA@fn1.serviceinfo7.ir:10808#%F0%9F%87%AB%F0%9F%87%AE%20%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%DB%8C
+vless://dba9d93f-6131-4931-818e-2c2b2aecd25a@185.179.154.182:42438?encryption=none&security=none&type=tcp#K-VPN-Kazem
