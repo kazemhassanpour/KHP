@@ -1,1 +1,2 @@
 vless://dba9d93f-6131-4931-818e-2c2b2aecd25a@185.179.154.182:42438?encryption=none&security=none&type=tcp#K-VPN-Kazem
+vless://dba9d93f-6131-4931-818e-2c2b2aecd25a@[2a13:7c00:9:30:f816:3eff:fe9d:feec]:42438?security=none&encryption=none&headerType=none&type=tcp#K-VPN-Kazem1
